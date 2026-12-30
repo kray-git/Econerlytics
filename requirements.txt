@@ -1,0 +1,8 @@
+# Data + ML training (scripts/train_tree_forecasts.py and notebooks/)
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+xgboost>=2.0
+
+# Optional: Jupyter / Colab local mirror
+# jupyter>=1.0
